@@ -12,4 +12,4 @@ CloudnativePG backups may be broken because the Ceph object store secret did not
 
 - Volsync doesn't clean up temp volumes after the volume populator has ran.
 
-    `task volsync:cleanup cluster=main`
+    `task volsync:cleanup cluster=kantai`
